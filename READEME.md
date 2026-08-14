@@ -209,19 +209,22 @@ using any modern web browser.
 
 ## Home Page
 
-(Add Screenshot Here)
+<img width="831" height="876" alt="Screenshot 2026-08-14 at 10 20 27 PM" src="https://github.com/user-attachments/assets/1da2f290-da2e-4ae1-979c-5a61ffbcc068" />
+
 
 ---
 
 ## Recommendation Results
 
-(Add Screenshot Here)
+<img width="1628" height="957" alt="Screenshot 2026-08-14 at 10 18 37 PM" src="https://github.com/user-attachments/assets/867c1543-09ae-4ae1-90ce-63dbbca91da4" />
+
 
 ---
 
 ## Dark Mode
 
-(Add Screenshot Here)
+<img width="865" height="873" alt="Screenshot 2026-08-14 at 10 16 29 PM" src="https://github.com/user-attachments/assets/30afc0b2-aaa2-44b8-829e-981ce7e5a09b" />
+
 
 ---
 
